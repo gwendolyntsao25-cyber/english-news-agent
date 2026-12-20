@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-17",
+  "weekday": "Thursday",
+  "category": "Technology",
+  "article": {
+    "title": "Sample: A community library opens a free technology workshop",
+    "publisher": "Sample News Desk",
+    "url": "https://example.com/sample-technology-workshop",
+    "published_at": "2026-12-17T07:00:00+08:00",
+    "content": "This clearly labeled sample story describes a neighborhood library starting a weekly workshop where residents can learn basic digital skills. The library says volunteer instructors will help visitors practice online safety and use common software. This is demonstration text, not a report of a real event.",
+    "availability": "Sample learning brief; not current news",
+    "source_text": "Sample data"
+  },
+  "summary_en": "A neighborhood library is presented as starting a weekly workshop to help residents build basic digital skills. The sample says volunteers will teach online safety and common software, but this story is fictional demonstration content.",
+  "brief_en": "A neighborhood library will hold a weekly workshop where volunteers help residents practice online safety and use common software. This is fictional sample content, not a real news report.",
+  "summary_zh_tw": "這則範例描述一間社區圖書館每週開設工作坊，協助居民培養基本數位技能。範例提到志工將教導網路安全與常用軟體，但這是虛構示範內容。",
+  "translation_zh_tw": "範例：社區圖書館開設免費科技工作坊\n\n這則虛構示範報導描述一間社區圖書館每週舉辦工作坊，讓居民學習基本數位技能。圖書館表示，志工講師將協助訪客練習網路安全觀念及使用常見軟體。這是示範文字，並非真實事件報導。",
+  "vocabularies": [
+    {
+      "word": "workshop",
+      "part_of_speech": "noun",
+      "meaning_zh_tw": "工作坊；研習會",
+      "definition": "A short course where people learn a skill through practical activities.",
+      "example": "The library runs a workshop on online safety.",
+      "example_zh_tw": "圖書館舉辦網路安全工作坊。",
+      "cambridge_url": "https://dictionary.cambridge.org/dictionary/english/workshop"
+    },
+    {
+      "word": "resident",
+      "part_of_speech": "noun",
+      "meaning_zh_tw": "居民",
+      "definition": "A person who lives in a particular place.",
+      "example": "Local residents can join the free classes.",
+      "example_zh_tw": "當地居民可以參加免費課程。",
+      "cambridge_url": "https://dictionary.cambridge.org/dictionary/english/resident"
+    },
+    {
+      "word": "volunteer",
+      "part_of_speech": "noun",
+      "meaning_zh_tw": "志工；自願者",
+      "definition": "A person who gives time to help without being paid.",
+      "example": "A volunteer helped visitors use the software.",
+      "example_zh_tw": "一位志工協助訪客使用軟體。",
+      "cambridge_url": "https://dictionary.cambridge.org/dictionary/english/volunteer"
+    },
+    {
+      "word": "digital",
+      "part_of_speech": "adjective",
+      "meaning_zh_tw": "數位的；數位化的",
+      "definition": "Using or relating to computer technology and electronic information.",
+      "example": "The program teaches basic digital skills.",
+      "example_zh_tw": "這項計畫教授基本數位技能。",
+      "cambridge_url": "https://dictionary.cambridge.org/dictionary/english/digital"
+    },
+    {
+      "word": "practice",
+      "part_of_speech": "verb",
+      "meaning_zh_tw": "練習；實踐",
+      "definition": "To do an activity repeatedly in order to improve at it.",
+      "example": "Visitors practice safe ways to browse online.",
+      "example_zh_tw": "訪客練習安全瀏覽網路的方法。",
+      "cambridge_url": "https://dictionary.cambridge.org/dictionary/english/practice"
+    }
+  ],
+  "content_type": "sample",
+  "audio": {
+    "dialogue": ""
+  },
+  "dialogue_en": "Mia: Did you see the story about the neighborhood library's technology workshop?\nLeo: I did. It sounds like a useful way to learn some everyday computer skills.\nMia: Yeah, especially if you feel a bit lost with new apps or online forms.\nLeo: That's true. People often need help with simple things, like making a strong password or spotting a suspicious message.\nMia: The sample story says volunteers will help visitors practice online safety and use common software.\nLeo: I like that it is hands-on. You can ask a question right when you get stuck.\nMia: Same here. Watching a video is fine, but sometimes you need someone to walk you through it.\nLeo: Do you think a weekly session is enough?\nMia: It could be a good start. People can come back with new questions, and the volunteers can see what everyone needs.\nLeo: It might also help people meet their neighbors.\nMia: Definitely. You learn a skill, but you also get to know people nearby.\nLeo: I wonder if they will cover phones as well as computers.\nMia: The story doesn't say, so we'd have to check with the library. But that would be handy.\nLeo: For sure. My parents sometimes ask me how to change a setting on their phones.\nMia: Mine too! Maybe I should look for a class like this near my place.\nLeo: Good idea. Even if you already know the basics, you might pick up a useful tip.\nMia: And you could help someone else once you feel more confident.\nLeo: Exactly. A little practice can make technology feel much less stressful.\nMia: That's a nice takeaway. I hope more community spaces offer simple, friendly classes.",
+  "dialogue_zh_tw": "Mia：你看到那則關於社區圖書館科技工作坊的新聞了嗎？\nLeo：看到了。感覺是學一些日常電腦技能的好方法。\nMia：對啊，尤其是不太熟悉新應用程式或線上表單的人。\nLeo：沒錯。大家常需要有人幫忙處理簡單的事，像是設定安全密碼或辨認可疑訊息。\nMia：範例報導說，志工會協助訪客練習網路安全，並使用常見軟體。\nLeo：我喜歡這種實作方式。遇到問題時可以馬上提問。\nMia：我也是。看影片不錯，但有時候還是需要有人帶著一步步操作。\nLeo：你覺得每週一次夠嗎？\nMia：可以是個好的開始。大家能帶著新問題再回來，志工也能了解每個人的需求。\nLeo：說不定也能讓大家認識鄰居。\nMia：真的。你不只能學技能，也能認識住在附近的人。\nLeo：不知道他們會不會教手機，還是只教電腦。\nMia：報導沒有提到，所以我們得問問圖書館。不過那會很實用。\nLeo：當然。我爸媽有時會問我怎麼調整手機設定。\nMia：我家也是！也許我該找找住家附近有沒有這種課。\nLeo：好主意。就算你已經懂基本操作，也可能學到實用的小技巧。\nMia：而且等你更有信心後，也可以幫助別人。\nLeo：正是如此。一點練習就能讓科技不那麼令人緊張。\nMia：這個結論不錯。希望更多社區空間能開設簡單又友善的課程。"
+}

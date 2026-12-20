@@ -1,0 +1,41 @@
+name: Manually publish Pages artifact
+on:
+  workflow_dispatch:
+    inputs:
+      artifact_run_id:
+        description: Actions run ID that contains the daily-learning-content artifact
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-learning-content
+          run-id: ${{ inputs.artifact_run_id }}
+          github-token: ${{ github.token }}
+          path: frontend/public/data
+      - name: Build the static site
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
+      - name: Publish to Cloudflare Pages
+        uses: cloudflare/pages-action@v1
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          projectName: ai-english-news-learning-assistant
+          directory: frontend/dist
+          gitHubToken: ${{ github.token }}
