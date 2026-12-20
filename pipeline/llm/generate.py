@@ -13,7 +13,7 @@ def generate_content(article, day, category):
     call_budget = int(os.getenv("DAILY_LLM_CALL_BUDGET", "2"))
     if call_budget < 1: raise RuntimeError("DAILY_LLM_CALL_BUDGET must allow at least one call")
     for attempt in range(min(call_budget, 2)):
-        response = client.chat.completions.create(model=os.getenv("OPENAI_MODEL", DEFAULT_MODEL), response_format={"type":"json_object"}, max_completion_tokens=9000, messages=messages)
+        response = client.chat.completions.create(model=os.getenv("OPENAI_MODEL") or DEFAULT_MODEL, response_format={"type":"json_object"}, max_completion_tokens=9000, messages=messages)
         raw = response.choices[0].message.content or "{}"
         try:
             result = DailyContent.model_validate_json(raw)
